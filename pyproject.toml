@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "top-100-ai"
+version = "0.1.0"
+description = "Daily auto-updated bilingual (EN/PL) directory of the Top 100 open-source AI projects on GitHub and Hugging Face."
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+authors = [
+  {name = "Konrad Hanus"},
+]
+keywords = [
+  "ai",
+  "artificial-intelligence",
+  "llm",
+  "github",
+  "huggingface",
+  "open-source",
+  "top-100",
+  "ranking",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+top100ai = "top100ai.cli:main"
+
+[project.urls]
+Homepage = "https://konradhanus.github.io/top-100-ai/"
+Repository = "https://github.com/konradhanus/top-100-ai"
+Issues = "https://github.com/konradhanus/top-100-ai/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra -p no:torchtyping -p no:xonsh -p no:dash -p no:jaxtyping -p no:typeguard"

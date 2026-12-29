@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Top 100 AI: Daily Open-Source AI Index</title>
+  <meta name="description" content="Daily updated bilingual index of the Top 100 open-source AI GitHub projects, fastest growing repositories, everyday AI tools, and open models.">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,700&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var m = localStorage.getItem("top100ai_mode");
+        if (m === "dark" || m === "light") document.documentElement.dataset.mode = m;
+        var l = localStorage.getItem("top100ai_lang");
+        if (l === "pl" || l === "en") document.documentElement.lang = l;
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to directory</a>
+
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <div class="brand-group">
+        <a class="brand-link" href="./" id="brand-home-link" aria-label="Top 100 AI home">
+          <svg class="brand-mark" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true">
+            <rect width="28" height="28" class="brand-mark-bg"></rect>
+            <rect width="28" height="4" class="brand-mark-accent"></rect>
+            <rect x="4" y="9" width="4" height="14" class="brand-mark-ink"></rect>
+            <rect x="11" y="9" width="6" height="14" class="brand-mark-ink"></rect>
+            <rect x="20" y="9" width="4" height="14" class="brand-mark-accent"></rect>
+          </svg>
+          <span class="brand-wordmark">Top 100 AI</span>
+        </a>
+        <p class="brand-sub" data-i18n="subtitle">Daily GitHub index of open-source AI tools, agents, and models.</p>
+      </div>
+
+      <div class="masthead-actions">
+        <div class="segmented" role="group" aria-label="Language" id="lang-switcher">
+          <button type="button" class="seg-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="seg-btn" data-lang="pl" aria-pressed="false">PL</button>
+        </div>
+
+        <button type="button" class="icon-toggle" id="theme-toggle" aria-label="Toggle color mode" aria-pressed="false">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="toggle-label" id="theme-toggle-label">Dark</span>
+        </button>
+
+        <a class="repo-cta" id="header-repo-link" href="https://github.com/konradhanus/top-100-ai" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository">
+          <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"></path>
+          </svg>
+          <span data-i18n="githubRepo">GitHub</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="shell main-content">
+    <section class="edition-strip" aria-labelledby="page-title">
+      <div class="edition-lead">
+        <h1 id="page-title" data-i18n="pageTitle">Open-source AI directory</h1>
+        <p class="edition-note" id="edition-note" data-i18n="editionNote">Automated daily snapshot of high-impact AI repositories and open weights.</p>
+      </div>
+
+      <dl class="edition-metrics" id="edition-metrics" aria-label="Dataset summary">
+        <div class="metric-item">
+          <dt data-i18n="metricUpdated">Updated</dt>
+          <dd class="num"><time id="stat-date">…</time></dd>
+        </div>
+        <div class="metric-item">
+          <dt data-i18n="metricTracked">Tracked repos</dt>
+          <dd class="num" id="stat-tracked">…</dd>
+        </div>
+        <div class="metric-item">
+          <dt data-i18n="metricTopStars">Top 100 stars</dt>
+          <dd class="num" id="stat-stars">…</dd>
+        </div>
+        <div class="metric-item">
+          <dt data-i18n="metricSignal">Growth signal</dt>
+          <dd id="stat-signal">…</dd>
+        </div>
+      </dl>
+    </section>
+
+    <div class="movers-banner" id="movers-banner" hidden>
+      <span class="movers-label" data-i18n="topMoverLabel">Top mover</span>
+      <div class="movers-list" id="movers-list"></div>
+    </div>
+
+    <nav class="tabs-bar" aria-label="Directory views">
+      <div class="tabs-list" role="tablist" id="primary-tabs">
+        <button type="button" role="tab" class="tab-btn" id="tab-top_100" data-tab="top_100" aria-selected="true" aria-controls="panel-directory">
+          <span data-i18n="tabTop100">Top 100</span>
+          <span class="tab-count num" id="count-top_100">0</span>
+        </button>
+        <button type="button" role="tab" class="tab-btn" id="tab-trending" data-tab="trending" aria-selected="false" aria-controls="panel-directory">
+          <span data-i18n="tabTrending">Fastest Growing</span>
+          <span class="tab-count num" id="count-trending">0</span>
+        </button>
+        <button type="button" role="tab" class="tab-btn" id="tab-everyday_ai" data-tab="everyday_ai" aria-selected="false" aria-controls="panel-directory">
+          <span data-i18n="tabEveryday">Everyday AI</span>
+          <span class="tab-count num" id="count-everyday_ai">0</span>
+        </button>
+        <button type="button" role="tab" class="tab-btn" id="tab-models" data-tab="models" aria-selected="false" aria-controls="panel-directory">
+          <span data-i18n="tabModels">Open Models</span>
+          <span class="tab-count num" id="count-models">0</span>
+        </button>
+        <button type="button" role="tab" class="tab-btn" id="tab-markdown" data-tab="markdown" aria-selected="false" aria-controls="panel-markdown">
+          <span data-i18n="tabMarkdown">Markdown Index</span>
+          <span class="tab-count num" id="count-markdown">15</span>
+        </button>
+      </div>
+    </nav>
+
+    <section class="controls-band" id="controls-band" aria-label="Search and filters">
+      <div class="controls-primary">
+        <div class="field-group search-group">
+          <label class="field-label" for="search-input" data-i18n="searchLabel">Search projects</label>
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="m20 20-3.5-3.5"></path>
+            </svg>
+            <input
+              type="search"
+              id="search-input"
+              name="q"
+              class="control-input"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="ollama, agents, voice, rag…"
+              data-i18n-placeholder="searchPlaceholder"
+            >
+            <button type="button" class="search-clear" id="search-clear" aria-label="Clear search" hidden>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M18 6 6 18M6 6l12 12"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="sort-select" data-i18n="sortLabel">Sort by</label>
+          <select id="sort-select" name="sort" class="control-select">
+            <option value="stars" data-i18n="sortStars">Stars (Most popular)</option>
+            <option value="growth" data-i18n="sortGrowth">Growth / Velocity</option>
+            <option value="pushed" data-i18n="sortPushed">Recently updated</option>
+            <option value="newest" data-i18n="sortNewest">Newest projects</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="lang-filter" data-i18n="languageLabel">Language</label>
+          <select id="lang-filter" name="language" class="control-select">
+            <option value="all" data-i18n="langAll">All languages</option>
+          </select>
+        </div>
+
+        <div class="field-group view-group">
+          <span class="field-label" id="view-label" data-i18n="viewLabel">Layout</span>
+          <div class="segmented" role="group" aria-labelledby="view-label" id="view-switcher">
+            <button type="button" class="seg-btn" data-view="cards" aria-pressed="true">
+              <svg class="icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <rect x="3" y="3" width="8" height="8"></rect>
+                <rect x="13" y="3" width="8" height="8"></rect>
+                <rect x="3" y="13" width="8" height="8"></rect>
+                <rect x="13" y="13" width="8" height="8"></rect>
+              </svg>
+              <span data-i18n="viewCards">Cards</span>
+            </button>
+            <button type="button" class="seg-btn" data-view="table" aria-pressed="false">
+              <svg class="icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <path d="M3 6h18M3 12h18M3 18h18"></path>
+              </svg>
+              <span data-i18n="viewTable">Table</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="category-row" id="category-pills" role="group" aria-label="Filter by category"></div>
+
+      <div class="results-bar">
+        <p class="results-summary" id="results-summary" role="status" aria-live="polite"></p>
+        <button type="button" class="text-action" id="reset-filters" hidden data-i18n="resetFilters">Reset filters</button>
+      </div>
+    </section>
+
+    <noscript>
+      <section class="state-box" role="alert">
+        <h2>JavaScript required for live filtering</h2>
+        <p>Enable JavaScript to search and filter this index, or browse the daily Markdown rankings directly in the <a href="https://github.com/konradhanus/top-100-ai">GitHub repository</a>.</p>
+      </section>
+    </noscript>
+
+    <section id="panel-directory" role="tabpanel" aria-labelledby="tab-top_100" class="directory-panel">
+      <div id="state-loading" class="skeleton-grid" aria-label="Loading directory">
+        <div class="skeleton-row"></div>
+        <div class="skeleton-row"></div>
+        <div class="skeleton-row"></div>
+        <div class="skeleton-row"></div>
+        <div class="skeleton-row"></div>
+        <div class="skeleton-row"></div>
+      </div>
+
+      <div id="state-error" class="state-box" role="alert" hidden>
+        <h2 id="error-title" data-i18n="errorTitle">Could not load directory data</h2>
+        <p id="error-message" data-i18n="errorGeneric">The portal could not fetch data.json from this location.</p>
+        <pre class="code-hint" id="error-command" hidden>python -m http.server -d docs 8000</pre>
+        <div class="state-actions">
+          <button type="button" class="btn-primary" id="retry-load" data-i18n="retryLoad">Retry</button>
+          <a class="btn-secondary" id="error-repo-link" href="https://github.com/konradhanus/top-100-ai" target="_blank" rel="noopener noreferrer" data-i18n="openRepoFallback">Browse Markdown on GitHub</a>
+        </div>
+      </div>
+
+      <div id="state-empty" class="state-box" hidden>
+        <h2 data-i18n="emptyTitle">No matching projects</h2>
+        <p id="empty-detail" data-i18n="emptyDetail">No entries match the active search query and filters in this view.</p>
+        <div class="state-actions">
+          <button type="button" class="btn-primary" id="empty-reset" data-i18n="resetFilters">Reset filters</button>
+        </div>
+      </div>
+
+      <div id="models-subnav" class="models-subnav" hidden>
+        <div class="segmented" role="group" aria-label="Open models source" id="models-source-switcher">
+          <button type="button" class="seg-btn" data-source="all" aria-pressed="true" data-i18n="modelsAll">All sources</button>
+          <button type="button" class="seg-btn" data-source="github" aria-pressed="false" data-i18n="modelsGithub">GitHub repos</button>
+          <button type="button" class="seg-btn" data-source="huggingface" aria-pressed="false" data-i18n="modelsHf">Hugging Face</button>
+        </div>
+      </div>
+
+      <div id="repo-results-section">
+        <h2 class="section-heading" id="repo-section-heading" hidden></h2>
+        <div id="cards-container" class="cards-grid" hidden></div>
+        <div id="table-container" class="table-wrap" hidden>
+          <table class="ledger-table">
+            <thead>
+              <tr>
+                <th scope="col" class="col-rank" data-i18n="colRank">Rank</th>
+                <th scope="col" class="col-project" data-i18n="colProject">Project</th>
+                <th scope="col" class="col-category" data-i18n="colCategory">Category</th>
+                <th scope="col" class="col-stars num-head" data-i18n="colStars">Stars</th>
+                <th scope="col" class="col-growth num-head" data-i18n="colGrowth">Growth</th>
+                <th scope="col" class="col-meta" data-i18n="colMeta">Stack</th>
+              </tr>
+            </thead>
+            <tbody id="table-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <section id="hf-results-section" class="hf-section" hidden aria-labelledby="hf-section-heading">
+        <div class="section-head-row">
+          <h2 class="section-heading" id="hf-section-heading" data-i18n="hfHeading">Hugging Face trending open models</h2>
+          <p class="section-sub" data-i18n="hfSub">Live snapshot of open-weight models ranked by Hugging Face trending score.</p>
+        </div>
+        <div id="hf-empty" class="inline-note" hidden data-i18n="hfEmpty">No Hugging Face trending models matched this snapshot or query.</div>
+        <div id="hf-cards-container" class="cards-grid hf-grid" hidden></div>
+        <div id="hf-table-container" class="table-wrap" hidden>
+          <table class="ledger-table">
+            <thead>
+              <tr>
+                <th scope="col" class="col-rank" data-i18n="colRank">Rank</th>
+                <th scope="col" class="col-project" data-i18n="colModel">Model</th>
+                <th scope="col" class="col-category" data-i18n="colTask">Task</th>
+                <th scope="col" class="col-stars num-head" data-i18n="colLikes">Likes</th>
+                <th scope="col" class="col-growth num-head" data-i18n="colDownloads">Downloads</th>
+              </tr>
+            </thead>
+            <tbody id="hf-table-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+
+    <section id="panel-markdown" role="tabpanel" aria-labelledby="tab-markdown" class="markdown-panel" hidden>
+      <div class="section-head-row">
+        <h2 class="section-heading" data-i18n="mdHeading">Daily Markdown reports on GitHub</h2>
+        <p class="section-sub" data-i18n="mdSub">Every ranking, category file, and daily digest is generated in English and Polish and committed directly to the repository.</p>
+      </div>
+
+      <div class="md-columns">
+        <section class="md-group" aria-labelledby="md-core-heading">
+          <h3 id="md-core-heading" class="md-group-title" data-i18n="mdCoreTitle">Core rankings</h3>
+          <ul class="md-list" id="md-core-list"></ul>
+        </section>
+
+        <section class="md-group" aria-labelledby="md-categories-heading">
+          <h3 id="md-categories-heading" class="md-group-title" data-i18n="mdCategoriesTitle">Category files</h3>
+          <ul class="md-list" id="md-categories-list"></ul>
+        </section>
+      </div>
+
+      <section class="md-group md-history-group" id="md-history-section" aria-labelledby="md-history-heading" hidden>
+        <h3 id="md-history-heading" class="md-group-title" data-i18n="mdHistoryTitle">Recent daily digests</h3>
+        <ul class="md-date-list" id="md-history-list"></ul>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-col">
+        <p class="footer-brand">Top 100 AI</p>
+        <p class="footer-note" data-i18n="footerNote">Automated daily index of open-source AI repositories and open weights. Static portal served from GitHub Pages.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer links">
+        <a id="footer-readme-link" href="https://github.com/konradhanus/top-100-ai/blob/main/README.md" target="_blank" rel="noopener noreferrer" data-i18n="footerReadme">README</a>
+        <a id="footer-data-link" href="./data.json" target="_blank" rel="noopener noreferrer" data-i18n="footerDataJson">data.json</a>
+        <a id="footer-repo-link" href="https://github.com/konradhanus/top-100-ai" target="_blank" rel="noopener noreferrer" data-i18n="footerSource">Repository</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

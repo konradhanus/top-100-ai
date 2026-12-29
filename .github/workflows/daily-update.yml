@@ -1,0 +1,81 @@
+name: Daily AI Top 100 Update
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Collect, Generate & Publish Daily Ranking
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run daily collection, generation, and link validation
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PYTHONUTF8: '1'
+        run: python scripts/run_daily.py --validate-links
+
+      - name: Verify generated outputs
+        env:
+          PYTHONUTF8: '1'
+        run: |
+          python - <<'EOF'
+          import json
+          from pathlib import Path
+
+          required_files = [
+              Path("data/latest.json"),
+              Path("README.md"),
+              Path("README.pl.md"),
+              Path("docs/data.json"),
+          ]
+          for path in required_files:
+              assert path.is_file(), f"Missing required file: {path}"
+              size = path.stat().st_size
+              assert size > 0, f"Required file is empty: {path}"
+
+          for json_path in (Path("data/latest.json"), Path("docs/data.json")):
+              payload = json.loads(json_path.read_text(encoding="utf-8"))
+              assert isinstance(payload, dict), f"{json_path} must be a JSON object"
+              for key in ("date", "categories", "top_100", "trending"):
+                  assert key in payload, f"Missing key '{key}' in {json_path}"
+              assert len(payload["top_100"]) > 0, f"Empty top_100 in {json_path}"
+
+          print("Verified all required outputs and JSON payloads successfully.")
+          EOF
+
+      - name: Commit and push daily update
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/ rankings/ docs/data.json README.md README.pl.md
+
+          if git diff --cached --quiet; then
+            echo "No changes detected; skipping commit."
+          else
+            UPDATE_DATE="$(date -u +%Y-%m-%d)"
+            git commit -m "chore(data): daily AI Top 100 update ${UPDATE_DATE}"
+            git pull --rebase origin "${GITHUB_REF_NAME:-main}"
+            git push
+          fi

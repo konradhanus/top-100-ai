@@ -1,0 +1,812 @@
+{
+  "updated_at": "2026-12-29T16:49:40Z",
+  "dates": [
+    "2026-12-29"
+  ],
+  "repos": {
+    "obra/superpowers": {
+      "2026-12-29": 345460
+    },
+    "affaan-m/ECC": {
+      "2026-12-29": 331553
+    },
+    "deepseek-ai/deepseek-harness": {
+      "2026-12-29": 302206
+    },
+    "NousResearch/hermes-agent": {
+      "2026-12-29": 277298
+    },
+    "anomalyco/opencode": {
+      "2026-12-29": 237508
+    },
+    "firecrawl/firecrawl": {
+      "2026-12-29": 225396
+    },
+    "stablyai/orca": {
+      "2026-12-29": 222537
+    },
+    "DietrichGebert/ponytail": {
+      "2026-12-29": 221693
+    },
+    "n8n-io/n8n": {
+      "2026-12-29": 215954
+    },
+    "microsoft/markitdown": {
+      "2026-12-29": 205331
+    },
+    "tensorflow/tensorflow": {
+      "2026-12-29": 200440
+    },
+    "ollama/ollama": {
+      "2026-12-29": 191841
+    },
+    "Significant-Gravitas/AutoGPT": {
+      "2026-12-29": 188820
+    },
+    "huggingface/transformers": {
+      "2026-12-29": 170498
+    },
+    "Graphify-Labs/graphify": {
+      "2026-12-29": 166348
+    },
+    "AUTOMATIC1111/stable-diffusion-webui": {
+      "2026-12-29": 165542
+    },
+    "farion1231/cc-switch": {
+      "2026-12-29": 164987
+    },
+    "langgenius/dify": {
+      "2026-12-29": 163947
+    },
+    "open-webui/open-webui": {
+      "2026-12-29": 162433
+    },
+    "anthropics/claude-code": {
+      "2026-12-29": 160891
+    },
+    "Snailclimb/JavaGuide": {
+      "2026-12-29": 160041
+    },
+    "langflow-ai/langflow": {
+      "2026-12-29": 157583
+    },
+    "github/spec-kit": {
+      "2026-12-29": 157520
+    },
+    "Comfy-Org/ComfyUI": {
+      "2026-12-29": 153773
+    },
+    "langchain-ai/langchain": {
+      "2026-12-29": 151330
+    },
+    "harry0703/MoneyPrinterTurbo": {
+      "2026-12-29": 151303
+    },
+    "garrytan/gstack": {
+      "2026-12-29": 146364
+    },
+    "ggml-org/llama.cpp": {
+      "2026-12-29": 141171
+    },
+    "openai/codex": {
+      "2026-12-29": 140574
+    },
+    "debpalash/VoiceStudio": {
+      "2026-12-29": 137694
+    },
+    "pbakaus/impeccable": {
+      "2026-12-29": 132716
+    },
+    "shadcn-ui/ui": {
+      "2026-12-29": 131964
+    },
+    "Panniantong/Agent-Reach": {
+      "2026-12-29": 129901
+    },
+    "JuliusBrussee/caveman": {
+      "2026-12-29": 129408
+    },
+    "TauricResearch/TradingAgents": {
+      "2026-12-29": 127819
+    },
+    "paperclipai/paperclip": {
+      "2026-12-29": 125178
+    },
+    "browser-use/browser-use": {
+      "2026-12-29": 124642
+    },
+    "thedotmack/claude-mem": {
+      "2026-12-29": 124518
+    },
+    "openai/whisper": {
+      "2026-12-29": 116813
+    },
+    "pingdotgg/t3code": {
+      "2026-12-29": 116642
+    },
+    "supabase/supabase": {
+      "2026-12-29": 116595
+    },
+    "heygen-com/hyperframes": {
+      "2026-12-29": 116200
+    },
+    "tt-a1i/archify": {
+      "2026-12-29": 115316
+    },
+    "D4Vinci/Scrapling": {
+      "2026-12-29": 110988
+    },
+    "ruvnet/RuView": {
+      "2026-12-29": 110786
+    },
+    "google-gemini/gemini-cli": {
+      "2026-12-29": 110386
+    },
+    "pytorch/pytorch": {
+      "2026-12-29": 106553
+    },
+    "deepseek-ai/DeepSeek-V3": {
+      "2026-12-29": 105094
+    },
+    "hacksider/Deep-Live-Cam": {
+      "2026-12-29": 103183
+    },
+    "Ebony-Vinyl/dsh-our-free-model": {
+      "2026-12-29": 102954
+    },
+    "vllm-project/vllm": {
+      "2026-12-29": 99837
+    },
+    "cheaper-inference/OmniRoute": {
+      "2026-12-29": 97636
+    },
+    "OpenHands/OpenHands": {
+      "2026-12-29": 96661
+    },
+    "infiniflow/ragflow": {
+      "2026-12-29": 96511
+    },
+    "koala73/worldmonitor": {
+      "2026-12-29": 96440
+    },
+    "PaddlePaddle/PaddleOCR": {
+      "2026-12-29": 95147
+    },
+    "modelcontextprotocol/servers": {
+      "2026-12-29": 93289
+    },
+    "opencv/opencv": {
+      "2026-12-29": 92257
+    },
+    "deepseek-ai/DeepSeek-R1": {
+      "2026-12-29": 92108
+    },
+    "OpenMontageInc/OpenMontage": {
+      "2026-12-29": 91849
+    },
+    "rtk-ai/rtk": {
+      "2026-12-29": 91671
+    },
+    "career-ops-hq/career-ops": {
+      "2026-12-29": 91532
+    },
+    "datawhalechina/hello-agents": {
+      "2026-12-29": 91375
+    },
+    "unclecode/crawl4ai": {
+      "2026-12-29": 89567
+    },
+    "ChatGPTNextWeb/NextChat": {
+      "2026-12-29": 88963
+    },
+    "bytedance/deer-flow": {
+      "2026-12-29": 87411
+    },
+    "unslothai/unsloth": {
+      "2026-12-29": 85713
+    },
+    "ruvnet/ruflo": {
+      "2026-12-29": 85604
+    },
+    "ccch1mneyyy/dsh-Go": {
+      "2026-12-29": 84542
+    },
+    "headroomlabs-ai/headroom": {
+      "2026-12-29": 82735
+    },
+    "shareAI-lab/learn-claude-code": {
+      "2026-12-29": 82169
+    },
+    "netdata/netdata": {
+      "2026-12-29": 82086
+    },
+    "ZhuLinsen/daily_stock_analysis": {
+      "2026-12-29": 78940
+    },
+    "tesseract-ocr/tesseract": {
+      "2026-12-29": 78158
+    },
+    "ai-job-search-dev/ai-job-search": {
+      "2026-12-29": 77359
+    },
+    "nomic-ai/gpt4all": {
+      "2026-12-29": 77333
+    },
+    "openbq-org/OpenBB": {
+      "2026-12-29": 77161
+    },
+    "shanraisshan/claude-code-best-practice": {
+      "2026-12-29": 76856
+    },
+    "hiyouga/LlamaFactory": {
+      "2026-12-29": 76747
+    },
+    "thedaviddias/Front-End-Checklist": {
+      "2026-12-29": 75114
+    },
+    "docling-project/docling": {
+      "2026-12-29": 72567
+    },
+    "cline/cline": {
+      "2026-12-29": 72433
+    },
+    "FoundationAgents/MetaGPT": {
+      "2026-12-29": 71884
+    },
+    "code-yeongyu/oh-my-openagent": {
+      "2026-12-29": 71673
+    },
+    "mem0ai/mem0": {
+      "2026-12-29": 71134
+    },
+    "HKUDS/DeepTutor": {
+      "2026-12-29": 69856
+    },
+    "Mintplex-Labs/anything-llm": {
+      "2026-12-29": 69770
+    },
+    "coreyhaines31/marketingskills": {
+      "2026-12-29": 69359
+    },
+    "scikit-learn/scikit-learn": {
+      "2026-12-29": 68803
+    },
+    "upstash/context7": {
+      "2026-12-29": 67122
+    },
+    "BerriAI/litellm": {
+      "2026-12-29": 66360
+    },
+    "ChromeDevTools/chrome-devtools-mcp": {
+      "2026-12-29": 64948
+    },
+    "sansan0/TrendRadar": {
+      "2026-12-29": 64946
+    },
+    "ultralytics/ultralytics": {
+      "2026-12-29": 64620
+    },
+    "keras-team/keras": {
+      "2026-12-29": 64505
+    },
+    "jamiepine/voicebox": {
+      "2026-12-29": 64041
+    },
+    "bojieli/ai-agent-book": {
+      "2026-12-29": 62502
+    },
+    "crewAIInc/crewAI": {
+      "2026-12-29": 62382
+    },
+    "MemPalace/mempalace": {
+      "2026-12-29": 61188
+    },
+    "meilisearch/meilisearch": {
+      "2026-12-29": 60367
+    },
+    "walidboulanouar/freefall": {
+      "2026-12-29": 46848
+    },
+    "wrong-nebula/sculta": {
+      "2026-12-29": 41752
+    },
+    "BaaRai/ARTEX": {
+      "2026-12-29": 57726
+    },
+    "saadkamal/opensky": {
+      "2026-12-29": 9668
+    },
+    "yetone/magpie": {
+      "2026-12-29": 53326
+    },
+    "51bodila/all-uncensored-ai": {
+      "2026-12-29": 9560
+    },
+    "lymvista/DeskDive": {
+      "2026-12-29": 7040
+    },
+    "lemomo-ai/lemo-opuscar": {
+      "2026-12-29": 34381
+    },
+    "google/elephant-goldfish-model": {
+      "2026-12-29": 28642
+    },
+    "hypit-ai/hypit": {
+      "2026-12-29": 33799
+    },
+    "codeWithNitish01/OpenUltron": {
+      "2026-12-29": 6102
+    },
+    "Vincentwei1021/video-shotcraft": {
+      "2026-12-29": 29805
+    },
+    "lexmount/moli": {
+      "2026-12-29": 25685
+    },
+    "ifixai-ai/iFixAi": {
+      "2026-12-29": 47307
+    },
+    "DuarteSantos8/openGym": {
+      "2026-12-29": 28102
+    },
+    "CorentinJ/Real-Time-Voice-Cloning": {
+      "2026-12-29": 60302
+    },
+    "ultralytics/yolov5": {
+      "2026-12-29": 58403
+    },
+    "zylon-ai/private-gpt": {
+      "2026-12-29": 57702
+    },
+    "ggml-org/whisper.cpp": {
+      "2026-12-29": 56566
+    },
+    "facebookresearch/segment-anything": {
+      "2026-12-29": 55330
+    },
+    "CherryHQ/cherry-studio": {
+      "2026-12-29": 54947
+    },
+    "lllyasviel/Fooocus": {
+      "2026-12-29": 54184
+    },
+    "mudler/LocalAI": {
+      "2026-12-29": 51220
+    },
+    "HKUDS/nanobot": {
+      "2026-12-29": 51074
+    },
+    "paperless-ngx/paperless-ngx": {
+      "2026-12-29": 50069
+    },
+    "exo-explore/exo": {
+      "2026-12-29": 49000
+    },
+    "pathwaycom/serviette": {
+      "2026-12-29": 58533
+    },
+    "aaif-goose/goose": {
+      "2026-12-29": 58361
+    },
+    "deepfakes/faceswap": {
+      "2026-12-29": 57667
+    },
+    "herdrdev/herdr": {
+      "2026-12-29": 56836
+    },
+    "upscayl/upscayl": {
+      "2026-12-29": 55205
+    },
+    "run-llama/llama_index": {
+      "2026-12-29": 53425
+    },
+    "roboflow/supervision": {
+      "2026-12-29": 52359
+    },
+    "microsoft/qlib": {
+      "2026-12-29": 51680
+    },
+    "anthropics/claude-plugins-official": {
+      "2026-12-29": 50901
+    },
+    "Aider-AI/aider": {
+      "2026-12-29": 50647
+    },
+    "GokuMohandas/Made-With-ML": {
+      "2026-12-29": 50517
+    },
+    "DeusData/codebase-memory-mcp": {
+      "2026-12-29": 50463
+    },
+    "AstrBotDevs/AstrBot": {
+      "2026-12-29": 48980
+    },
+    "jeecgboot/JeecgBoot": {
+      "2026-12-29": 48926
+    },
+    "LibreChat-AI/LibreChat": {
+      "2026-12-29": 48737
+    },
+    "zhayujie/CowAgent": {
+      "2026-12-29": 48585
+    },
+    "siyuan-note/siyuan": {
+      "2026-12-29": 47901
+    },
+    "oobabooga/textgen": {
+      "2026-12-29": 47776
+    },
+    "streamlit/streamlit": {
+      "2026-12-29": 47080
+    },
+    "reactive-resume/reactive-resume": {
+      "2026-12-29": 47052
+    },
+    "langchain-ai/langgraph": {
+      "2026-12-29": 46971
+    },
+    "milvus-io/milvus": {
+      "2026-12-29": 46969
+    },
+    "janhq/jan": {
+      "2026-12-29": 46947
+    },
+    "coqui-ai/TTS": {
+      "2026-12-29": 46374
+    },
+    "mksglu/context-mode": {
+      "2026-12-29": 45156
+    },
+    "Donchitos/Claude-Code-Game-Studios": {
+      "2026-12-29": 45015
+    },
+    "HKUDS/Vibe-Trading": {
+      "2026-12-29": 44803
+    },
+    "gitroomhq/postiz-app": {
+      "2026-12-29": 44777
+    },
+    "lyogavin/airllm": {
+      "2026-12-29": 44702
+    },
+    "ray-project/ray": {
+      "2026-12-29": 44670
+    },
+    "Kong/kong": {
+      "2026-12-29": 44576
+    },
+    "gradio-app/gradio": {
+      "2026-12-29": 44443
+    },
+    "wshobson/agents": {
+      "2026-12-29": 44248
+    },
+    "aymericdamien/TensorFlow-Examples": {
+      "2026-12-29": 43720
+    },
+    "agno-agi/agno": {
+      "2026-12-29": 43655
+    },
+    "deepspeedai/DeepSpeed": {
+      "2026-12-29": 43532
+    },
+    "tinyhumansai/openhuman": {
+      "2026-12-29": 43381
+    },
+    "chatboxai/chatbox": {
+      "2026-12-29": 42894
+    },
+    "patchy631/ai-engineering-hub": {
+      "2026-12-29": 42552
+    },
+    "ahujasid/mcp-for-blender": {
+      "2026-12-29": 42379
+    },
+    "can1357/oh-my-pi": {
+      "2026-12-29": 42195
+    },
+    "AlexsJones/llmfit": {
+      "2026-12-29": 42111
+    },
+    "microsoft/playwright-mcp": {
+      "2026-12-29": 41646
+    },
+    "JCodesMore/ai-website-cloner-template": {
+      "2026-12-29": 41633
+    },
+    "ashishpatel26/500-AI-Agents-Projects": {
+      "2026-12-29": 41544
+    },
+    "Yeachan-Heo/oh-my-claudecode": {
+      "2026-12-29": 41465
+    },
+    "VectifyAI/PageIndex": {
+      "2026-12-29": 41441
+    },
+    "hpcaitech/ColossalAI": {
+      "2026-12-29": 41426
+    },
+    "datalab-to/marker": {
+      "2026-12-29": 41373
+    },
+    "HKUDS/LightRAG": {
+      "2026-12-29": 41365
+    },
+    "codewhale-hq/Codewhale": {
+      "2026-12-29": 41315
+    },
+    "virgiliojr94/book-to-skill": {
+      "2026-12-29": 41250
+    },
+    "pingcap/tidb": {
+      "2026-12-29": 40907
+    },
+    "photoprism/photoprism": {
+      "2026-12-29": 40594
+    },
+    "sgl-project/sglang": {
+      "2026-12-29": 40311
+    },
+    "Tencent/WeKnora": {
+      "2026-12-29": 40241
+    },
+    "2noise/ChatTTS": {
+      "2026-12-29": 40231
+    },
+    "google/langextract": {
+      "2026-12-29": 40104
+    },
+    "google-research/google-research": {
+      "2026-12-29": 39955
+    },
+    "mindsdb/mindshub": {
+      "2026-12-29": 39925
+    },
+    "stanfordnlp/dspy": {
+      "2026-12-29": 39735
+    },
+    "The-Vibe-Company/quivr": {
+      "2026-12-29": 39731
+    },
+    "CopilotKit/CopilotKit": {
+      "2026-12-29": 39454
+    },
+    "suno-ai/bark": {
+      "2026-12-29": 39422
+    },
+    "PDFMathTranslate/PDFMathTranslate": {
+      "2026-12-29": 39328
+    },
+    "langfuse/langfuse": {
+      "2026-12-29": 39186
+    },
+    "blakeblackshear/frigate": {
+      "2026-12-29": 39074
+    },
+    "naptha/tesseract.js": {
+      "2026-12-29": 38919
+    },
+    "agentscope-ai/QwenPaw": {
+      "2026-12-29": 38828
+    },
+    "ItzCrazyKns/Vane": {
+      "2026-12-29": 38715
+    },
+    "khoj-ai/khoj": {
+      "2026-12-29": 38565
+    },
+    "google-ai-edge/mediapipe": {
+      "2026-12-29": 38434
+    },
+    "mukul975/Anthropic-Cybersecurity-Skills": {
+      "2026-12-29": 38348
+    },
+    "agentscope-ai/agentscope": {
+      "2026-12-29": 38152
+    },
+    "DayuanJiang/next-ai-draw-io": {
+      "2026-12-29": 37762
+    },
+    "TencentARC/GFPGAN": {
+      "2026-12-29": 37738
+    },
+    "microsoft/graphrag": {
+      "2026-12-29": 37571
+    },
+    "LAION-AI/Open-Assistant": {
+      "2026-12-29": 37330
+    },
+    "AgriciDaniel/claude-seo": {
+      "2026-12-29": 37228
+    },
+    "SillyTavern/SillyTavern": {
+      "2026-12-29": 37229
+    },
+    "vxcontrol/pentagi": {
+      "2026-12-29": 37204
+    },
+    "jax-ml/jax": {
+      "2026-12-29": 36857
+    },
+    "continuedev/continue": {
+      "2026-12-29": 36752
+    },
+    "qdrant/qdrant": {
+      "2026-12-29": 36227
+    },
+    "github/github-mcp-server": {
+      "2026-12-29": 35635
+    },
+    "78/xiaozhi-esp32": {
+      "2026-12-29": 35353
+    },
+    "davila7/claude-code-templates": {
+      "2026-12-29": 35307
+    },
+    "huggingface/diffusers": {
+      "2026-12-29": 35212
+    },
+    "iOfficeAI/AionUi": {
+      "2026-12-29": 35078
+    },
+    "TheAlgorithms/C-Plus-Plus": {
+      "2026-12-29": 35007
+    },
+    "t8y2/dbx": {
+      "2026-12-29": 35002
+    },
+    "openai/CLIP": {
+      "2026-12-29": 34762
+    },
+    "CMU-Perceptual-Computing-Lab/openpose": {
+      "2026-12-29": 34684
+    },
+    "Infisical/infisical": {
+      "2026-12-29": 34565
+    },
+    "BVLC/caffe": {
+      "2026-12-29": 34536
+    },
+    "fishaudio/fish-speech": {
+      "2026-12-29": 34411
+    },
+    "tinygrad/tinygrad": {
+      "2026-12-29": 34341
+    },
+    "topoteretes/cognee": {
+      "2026-12-29": 34290
+    },
+    "lllyasviel/ControlNet": {
+      "2026-12-29": 34222
+    },
+    "explosion/spaCy": {
+      "2026-12-29": 34181
+    },
+    "getzep/graphiti": {
+      "2026-12-29": 34031
+    },
+    "onyx-dot-app/onyx": {
+      "2026-12-29": 33969
+    },
+    "jackwener/OpenCLI": {
+      "2026-12-29": 33941
+    },
+    "zeroclaw-labs/zeroclaw": {
+      "2026-12-29": 33939
+    },
+    "lutzroeder/netron": {
+      "2026-12-29": 33827
+    },
+    "Zackriya-Solutions/meetily": {
+      "2026-12-29": 33827
+    },
+    "decolua/9router": {
+      "2026-12-29": 33751
+    },
+    "tirth8205/code-review-graph": {
+      "2026-12-29": 33325
+    },
+    "mckaywrigley/chatbot-ui": {
+      "2026-12-29": 33291
+    },
+    "ScrapeGraphAI/Scrapegraph-ai": {
+      "2026-12-29": 33267
+    },
+    "atuinsh/atuin": {
+      "2026-12-29": 33147
+    },
+    "open-mmlab/mmdetection": {
+      "2026-12-29": 33074
+    },
+    "feder-cr/Jobs_Applier_AI_Agent": {
+      "2026-12-29": 32971
+    },
+    "nautechsystems/nautilus_trader": {
+      "2026-12-29": 32962
+    },
+    "openai/openai-python": {
+      "2026-12-29": 32481
+    },
+    "ComposioHQ/composio": {
+      "2026-12-29": 31816
+    },
+    "QwenLM/qwen-code": {
+      "2026-12-29": 31676
+    },
+    "openai/openai-agents-python": {
+      "2026-12-29": 31668
+    },
+    "Lightning-AI/pytorch-lightning": {
+      "2026-12-29": 31565
+    },
+    "assafelovic/gpt-researcher": {
+      "2026-12-29": 31392
+    },
+    "yikart/AiToEarn": {
+      "2026-12-29": 31383
+    },
+    "nanocoai/nanoclaw": {
+      "2026-12-29": 31367
+    },
+    "NVIDIA/SkillSpector": {
+      "2026-12-29": 31116
+    },
+    "eugeneyan/applied-ml": {
+      "2026-12-29": 31105
+    },
+    "mlflow/mlflow": {
+      "2026-12-29": 30841
+    },
+    "harvard-edge/cs249r_book": {
+      "2026-12-29": 30829
+    },
+    "opendataloader-project/opendataloader-pdf": {
+      "2026-12-29": 30818
+    },
+    "kestra-io/kestra": {
+      "2026-12-29": 30627
+    },
+    "Genesis-Embodied-AI/genesis-world": {
+      "2026-12-29": 30578
+    },
+    "mastra-ai/mastra": {
+      "2026-12-29": 30418
+    },
+    "simstudioai/sim": {
+      "2026-12-29": 30393
+    },
+    "modular/modular": {
+      "2026-12-29": 30341
+    },
+    "JaidedAI/EasyOCR": {
+      "2026-12-29": 30256
+    },
+    "labring/FastGPT": {
+      "2026-12-29": 30252
+    },
+    "yamadashy/repomix": {
+      "2026-12-29": 30213
+    },
+    "chroma-core/chroma": {
+      "2026-12-29": 29969
+    },
+    "alibaba/page-agent": {
+      "2026-12-29": 29834
+    },
+    "huggingface/lerobot": {
+      "2026-12-29": 29786
+    },
+    "srbhr/Resume-Matcher": {
+      "2026-12-29": 29772
+    },
+    "BitterSecurity/Decepticon": {
+      "2026-12-29": 29770
+    },
+    "vercel-labs/agent-desktop": {
+      "2026-12-29": 29720
+    },
+    "ml-explore/mlx": {
+      "2026-12-29": 29666
+    }
+  }
+}
