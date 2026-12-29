@@ -60,11 +60,11 @@ Leading open-weight AI models, local inference engines on GitHub, and live trend
 | 🥇 1 | [**TelegramMessenger/TinyASR**](https://huggingface.co/TelegramMessenger/TinyASR) | TelegramMessenger | `automatic-speech-recognition` | ❤️ 1.6k | ⬇️ 0 | `tinyasr`, `safetensors`, `asr` |
 | 🥈 2 | [**zai-org/GLM-5.4**](https://huggingface.co/zai-org/GLM-5.4) | zai-org | `text-generation` | ❤️ 1.3k | ⬇️ 19.7k | `transformers`, `safetensors`, `glm_loop` |
 | 🥉 3 | [**meta-models/Muse-Glimmer-1.5-30B**](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) | meta-models | `image-text-to-text` | ❤️ 2.4k | ⬇️ 99.3k | `transformers`, `safetensors`, `muse_glimmer` |
-| 4 | [**FermionResearch/Neutrino-2**](https://huggingface.co/FermionResearch/Neutrino-2) | FermionResearch | `text-generation` | ❤️ 801 | ⬇️ 17.4k | `neutrino2`, `neutrino-2`, `fermion-research` |
+| 4 | [**FermionResearch/Neutrino-2**](https://huggingface.co/FermionResearch/Neutrino-2) | FermionResearch | `text-generation` | ❤️ 805 | ⬇️ 17.4k | `neutrino2`, `neutrino-2`, `fermion-research` |
 | 5 | [**Qwen/Qwen4-35B-A3B**](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Qwen | `image-text-to-text` | ❤️ 12.2k | ⬇️ 600.7k | `transformers`, `safetensors`, `qwen4_moe` |
 | 6 | [**mistralai/NemoChonk-Nano-95B-A7B-Preview**](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) | mistralai | `image-text-to-text` | ❤️ 3.1k | ⬇️ 57.6k | `vLLM`, `conversational`, `image-text-to-text` |
 | 7 | [**deepseek-ai/DeepSeek-V4.1-Flash-1214**](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | deepseek-ai | `image-text-to-text` | ❤️ 5.5k | ⬇️ 256.3k | `transformers`, `safetensors`, `deepseek_v41` |
-| 8 | [**neuphonic/neutts-mini-1**](https://huggingface.co/neuphonic/neutts-mini-1) | neuphonic | `text-to-speech` | ❤️ 694 | ⬇️ 14.8k | `gguf`, `speech`, `multilingual` |
+| 8 | [**neuphonic/neutts-mini-1**](https://huggingface.co/neuphonic/neutts-mini-1) | neuphonic | `text-to-speech` | ❤️ 695 | ⬇️ 14.8k | `gguf`, `speech`, `multilingual` |
 | 9 | [**inclusionAI/Ling-3.3-flash**](https://huggingface.co/inclusionAI/Ling-3.3-flash) | inclusionAI | `image-text-to-text` | ❤️ 561 | ⬇️ 5.3k | `safetensors`, `bailing_moe_v3_vl`, `image-text-to-text` |
 | 10 | [**tencent/Hy4.1-flash**](https://huggingface.co/tencent/Hy4.1-flash) | tencent | `image-text-to-text` | ❤️ 555 | ⬇️ 9.4k | `transformers`, `safetensors`, `hy_v4_flash` |
 | 11 | [**sand-ai/MAGI-2**](https://huggingface.co/sand-ai/MAGI-2) | sand-ai | `text-to-video` | ❤️ 437 | ⬇️ 80 | `magi-2`, `safetensors`, `video-generation` |
@@ -87,4 +87,4 @@ Leading open-weight AI models, local inference engines on GitHub, and live trend
 
 [↑ Back to Top](#top) · [🏠 Home](../../README.md) · [🇵🇱 Polski](../pl/models.md) · [🌐 Interactive Web App](https://konradhanus.github.io/top-100-ai/)
 
-_Auto-generated on `2026-12-29T16:49:40Z` by `top-100-ai`_
+_Auto-generated on `2026-12-29T16:56:18Z` by `top-100-ai`_

@@ -61,10 +61,10 @@ Jump straight into any of the 8 core AI domains. Every category page lists all p
 
 | # | Project | Category | Stars | Velocity | Description |
 | :---: | --- | --- | ---: | ---: | --- |
-| 🥇 1 | [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) [🌐](https://freefall.run) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **46.8k** | 3346 ⭐/day | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works… |
+| 🥇 1 | [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) [🌐](https://freefall.run) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **46.9k** | 3347 ⭐/day | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works… |
 | 🥈 2 | [**deepseek-ai/deepseek-harness**](https://github.com/deepseek-ai/deepseek-harness) [🌐](https://deepseek.com/harness) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **302.2k** | 2190 ⭐/day | DeepSeek Harness: Everything is a Plugin. |
 | 🥉 3 | [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) | [🔬 Multimodal, Vision & Robotics](rankings/en/categories/multimodal-vision.md) | **41.8k** | 1546 ⭐/day | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep… |
-| 4 | [**ccch1mneyyy/dsh-Go**](https://github.com/ccch1mneyyy/dsh-Go) [🌐](https://go.chimneys.ai) | [💬 Chatbots, UI & Everyday Assistants](rankings/en/categories/chat-assistants.md) | **84.5k** | 1301 ⭐/day | Mobile AI agent companion for running DeepSeek Harness, Claude Code, and Codex locally on your phone or… |
+| 4 | [**ccch1mneyyy/dsh-Go**](https://github.com/ccch1mneyyy/dsh-Go) [🌐](https://go.chimneys.ai) | [💬 Chatbots, UI & Everyday Assistants](rankings/en/categories/chat-assistants.md) | **84.6k** | 1301 ⭐/day | Mobile AI agent companion for running DeepSeek Harness, Claude Code, and Codex locally on your phone or… |
 | 5 | [**affaan-m/ECC**](https://github.com/affaan-m/ECC) [🌐](https://ecc.tools) | [💻 Coding & Developer Tools](rankings/en/categories/coding-devtools.md) | **331.6k** | 961 ⭐/day | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first… |
 | 6 | [**DietrichGebert/ponytail**](https://github.com/DietrichGebert/ponytail) [🌐](https://ponytail.dev) | [💻 Coding & Developer Tools](rankings/en/categories/coding-devtools.md) | **221.7k** | 1108 ⭐/day | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
 | 7 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **57.7k** | 704 ⭐/day | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings.… |
@@ -110,7 +110,7 @@ Practical, ready-to-use AI apps, chat UIs, local LLM runners, voice/image studio
 | 1 | [**TelegramMessenger/TinyASR**](https://huggingface.co/TelegramMessenger/TinyASR) | `automatic-speech-recognition` | ❤️ 1.6k | ⬇️ 0 |
 | 2 | [**zai-org/GLM-5.4**](https://huggingface.co/zai-org/GLM-5.4) | `text-generation` | ❤️ 1.3k | ⬇️ 19.7k |
 | 3 | [**meta-models/Muse-Glimmer-1.5-30B**](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) | `image-text-to-text` | ❤️ 2.4k | ⬇️ 99.3k |
-| 4 | [**FermionResearch/Neutrino-2**](https://huggingface.co/FermionResearch/Neutrino-2) | `text-generation` | ❤️ 801 | ⬇️ 17.4k |
+| 4 | [**FermionResearch/Neutrino-2**](https://huggingface.co/FermionResearch/Neutrino-2) | `text-generation` | ❤️ 805 | ⬇️ 17.4k |
 | 5 | [**Qwen/Qwen4-35B-A3B**](https://huggingface.co/Qwen/Qwen4-35B-A3B) | `image-text-to-text` | ❤️ 12.2k | ⬇️ 600.7k |
 
 **[→ Explore full Open Models & Hugging Face leaderboard](rankings/en/models.md)**
@@ -140,4 +140,4 @@ Every daily run records a timestamped snapshot so you can track new Top 100 entr
 
 [↑ Back to Top](#top) · [🏠 Home](README.md) · [🇵🇱 Polski](README.pl.md) · [🌐 Interactive Web App](https://konradhanus.github.io/top-100-ai/)
 
-_Auto-generated on `2026-12-29T16:49:40Z` by `top-100-ai`_
+_Auto-generated on `2026-12-29T16:56:18Z` by `top-100-ai`_

@@ -61,10 +61,10 @@ Przejdź bezpośrednio do jednej z 8 głównych dziedzin AI. Każda strona kateg
 
 | # | Projekt | Kategoria | Gwiazdki | Tempo | Opis |
 | :---: | --- | --- | ---: | ---: | --- |
-| 🥇 1 | [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) [🌐](https://freefall.run) | [🤖 Agenci AI i Automatyzacja](rankings/pl/categories/agents-automation.md) | **46.8k** | 3346 ⭐/dz. | Otwarty asystent głosowy sterujący komputerem — mówisz polecenie, a agent AI klika i wykonuje zadania na… |
+| 🥇 1 | [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) [🌐](https://freefall.run) | [🤖 Agenci AI i Automatyzacja](rankings/pl/categories/agents-automation.md) | **46.9k** | 3347 ⭐/dz. | Otwarty asystent głosowy sterujący komputerem — mówisz polecenie, a agent AI klika i wykonuje zadania na… |
 | 🥈 2 | [**deepseek-ai/deepseek-harness**](https://github.com/deepseek-ai/deepseek-harness) [🌐](https://deepseek.com/harness) | [🤖 Agenci AI i Automatyzacja](rankings/pl/categories/agents-automation.md) | **302.2k** | 2190 ⭐/dz. | Otwarty, wtyczkowy ekosystem (harness) od DeepSeek do budowania i rozszerzania modularnych agentów AI. |
 | 🥉 3 | [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) | [🔬 Multimodalność, Wizja i Robotyka](rankings/pl/categories/multimodal-vision.md) | **41.8k** | 1546 ⭐/dz. | Ultralekki (1,2 MB) silnik modelowania 3D w języku Rust zaprojektowany specjalnie dla agentów AI. |
-| 4 | [**ccch1mneyyy/dsh-Go**](https://github.com/ccch1mneyyy/dsh-Go) [🌐](https://go.chimneys.ai) | [💬 Chatboty, Interfejsy i Asystenci](rankings/pl/categories/chat-assistants.md) | **84.5k** | 1301 ⭐/dz. | Aplikacja mobilna pozwalająca uruchamiać agentów AI lokalnie na telefonie oraz zdalnie sterować agentami na… |
+| 4 | [**ccch1mneyyy/dsh-Go**](https://github.com/ccch1mneyyy/dsh-Go) [🌐](https://go.chimneys.ai) | [💬 Chatboty, Interfejsy i Asystenci](rankings/pl/categories/chat-assistants.md) | **84.6k** | 1301 ⭐/dz. | Aplikacja mobilna pozwalająca uruchamiać agentów AI lokalnie na telefonie oraz zdalnie sterować agentami na… |
 | 5 | [**affaan-m/ECC**](https://github.com/affaan-m/ECC) [🌐](https://ecc.tools) | [💻 Programowanie i Narzędzia Dev](rankings/pl/categories/coding-devtools.md) | **331.6k** | 961 ⭐/dz. | System optymalizacji agentów kodujących (Claude Code, Codex, Cursor) z pamięcią, umiejętnościami i kontrolą… |
 | 6 | [**DietrichGebert/ponytail**](https://github.com/DietrichGebert/ponytail) [🌐](https://ponytail.dev) | [💻 Programowanie i Narzędzia Dev](rankings/pl/categories/coding-devtools.md) | **221.7k** | 1108 ⭐/dz. | Zestaw reguł i wtyczek dyscyplinujących agentów kodujących AI, by pisali prosty, minimalistyczny kod bez… |
 | 7 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | [🤖 Agenci AI i Automatyzacja](rankings/pl/categories/agents-automation.md) | **57.7k** | 704 ⭐/dz. | Autonomiczny, self-hosted system AI do testów penetracyjnych i audytów bezpieczeństwa aplikacji. |
@@ -110,7 +110,7 @@ Praktyczne, gotowe do użycia aplikacje AI, interfejsy czatu, lokalne uruchamian
 | 1 | [**TelegramMessenger/TinyASR**](https://huggingface.co/TelegramMessenger/TinyASR) | `automatic-speech-recognition` | ❤️ 1.6k | ⬇️ 0 |
 | 2 | [**zai-org/GLM-5.4**](https://huggingface.co/zai-org/GLM-5.4) | `text-generation` | ❤️ 1.3k | ⬇️ 19.7k |
 | 3 | [**meta-models/Muse-Glimmer-1.5-30B**](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) | `image-text-to-text` | ❤️ 2.4k | ⬇️ 99.3k |
-| 4 | [**FermionResearch/Neutrino-2**](https://huggingface.co/FermionResearch/Neutrino-2) | `text-generation` | ❤️ 801 | ⬇️ 17.4k |
+| 4 | [**FermionResearch/Neutrino-2**](https://huggingface.co/FermionResearch/Neutrino-2) | `text-generation` | ❤️ 805 | ⬇️ 17.4k |
 | 5 | [**Qwen/Qwen4-35B-A3B**](https://huggingface.co/Qwen/Qwen4-35B-A3B) | `image-text-to-text` | ❤️ 12.2k | ⬇️ 600.7k |
 
 **[→ Zobacz pełne zestawienie otwartych modeli (GitHub + Hugging Face)](rankings/pl/models.md)**
@@ -140,4 +140,4 @@ Każde codzienne uruchomienie zapisuje snapshot z datą, co pozwala śledzić no
 
 [↑ Powrót na górę](#top) · [🏠 Strona główna](README.pl.md) · [🇬🇧 English](README.md) · [🌐 Aplikacja webowa](https://konradhanus.github.io/top-100-ai/)
 
-_Wygenerowano automatycznie `2026-12-29T16:49:40Z` przez `top-100-ai`_
+_Wygenerowano automatycznie `2026-12-29T16:56:18Z` przez `top-100-ai`_
