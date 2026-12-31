@@ -4,17 +4,18 @@
 
 # 🗂️ Archiwum raportów dziennych
 
-Chronologiczny indeks wszystkich dziennych snapshotów Top 100 AI (**2** raporty w archiwum, najnowszy: **2026-12-30**).
+Chronologiczny indeks wszystkich dziennych snapshotów Top 100 AI (**3** raporty w archiwum, najnowszy: **2026-12-31**).
 
 **Kategorie:** [🤖 Agenci AI i Automatyzacja](categories/agents-automation.md) · [💬 Chatboty, Interfejsy i Asystenci](categories/chat-assistants.md) · [💻 Programowanie i Narzędzia Dev](categories/coding-devtools.md) · [🧠 Otwarte Modele i Lokalne LLM](categories/models-local-llm.md) · [🎨 AI do Obrazu, Wideo i Dźwięku](categories/image-video-audio.md) · [📚 RAG, Wiedza i Produktywność](categories/rag-productivity.md) · [⚙️ Frameworki, Trenowanie i MLOps](categories/frameworks-mlops.md) · [🔬 Multimodalność, Wizja i Robotyka](categories/multimodal-vision.md)
 
 | # | Data | Raport dzienny | Wersja angielska |
 | :---: | --- | --- | --- |
-| 1 | `2026-12-30` | [**📰 Raport dzienny — 2026-12-30**](daily/2026-12-30.md) *(Najnowszy)* | [🇬🇧 English (2026-12-30)](../en/daily/2026-12-30.md) |
-| 2 | `2026-12-29` | [📰 Raport dzienny — 2026-12-29](daily/2026-12-29.md) | [🇬🇧 English (2026-12-29)](../en/daily/2026-12-29.md) |
+| 1 | `2026-12-31` | [**📰 Raport dzienny — 2026-12-31**](daily/2026-12-31.md) *(Najnowszy)* | [🇬🇧 English (2026-12-31)](../en/daily/2026-12-31.md) |
+| 2 | `2026-12-30` | [📰 Raport dzienny — 2026-12-30](daily/2026-12-30.md) | [🇬🇧 English (2026-12-30)](../en/daily/2026-12-30.md) |
+| 3 | `2026-12-29` | [📰 Raport dzienny — 2026-12-29](daily/2026-12-29.md) | [🇬🇧 English (2026-12-29)](../en/daily/2026-12-29.md) |
 
 ---
 
 [↑ Powrót na górę](#top) · [🏠 Strona główna](../../README.pl.md) · [🇬🇧 English](../en/archive.md) · [🌐 Aplikacja webowa](https://konradhanus.github.io/top-100-ai/)
 
-_Wygenerowano automatycznie `2026-12-30T13:14:58Z` przez `top-100-ai`_
+_Wygenerowano automatycznie `2026-12-31T13:32:54Z` przez `top-100-ai`_
