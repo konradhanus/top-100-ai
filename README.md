@@ -4,17 +4,17 @@
 
 # 🏆 Top 100 AI Projects on GitHub
 
-![Updated](https://img.shields.io/badge/Updated-2027--01--01-0ea5e9?style=flat-square) ![Top 100 AI Projects](https://img.shields.io/badge/Top%20100%20AI%20Projects-630%20projects-10b981?style=flat-square) [![Auto-Updated Daily](https://img.shields.io/badge/Auto--Updated-Daily%20via%20GitHub%20Actions-2563eb?style=flat-square)](https://github.com/konradhanus/top-100-ai/actions) [![Interactive Web App](https://img.shields.io/badge/Interactive%20Web%20App-Explore%20Live-059669?style=flat-square)](https://konradhanus.github.io/top-100-ai/) [![License](https://img.shields.io/badge/License-MIT-475569?style=flat-square)](LICENSE)
+![Updated](https://img.shields.io/badge/Updated-2027--01--02-0ea5e9?style=flat-square) ![Top 100 AI Projects](https://img.shields.io/badge/Top%20100%20AI%20Projects-629%20projects-10b981?style=flat-square) [![Auto-Updated Daily](https://img.shields.io/badge/Auto--Updated-Daily%20via%20GitHub%20Actions-2563eb?style=flat-square)](https://github.com/konradhanus/top-100-ai/actions) [![Interactive Web App](https://img.shields.io/badge/Interactive%20Web%20App-Explore%20Live-059669?style=flat-square)](https://konradhanus.github.io/top-100-ai/) [![License](https://img.shields.io/badge/License-MIT-475569?style=flat-square)](LICENSE)
 
 **An automated, daily-updated directory of the most popular, fastest-growing, and most practical open-source AI projects on GitHub — plus trending open models from Hugging Face.**
 
-[🏆 Top 100](rankings/en/top-100.md) · [🚀 Fastest Growing](rankings/en/trending.md) · [✨ Everyday AI](rankings/en/everyday-ai.md) · [🧠 Open Models](rankings/en/models.md) · [📂 Categories](#categories) · [📰 Daily Digest](rankings/en/daily/2027-01-01.md) · [🌐 Interactive Web App](https://konradhanus.github.io/top-100-ai/)
+[🏆 Top 100](rankings/en/top-100.md) · [🚀 Fastest Growing](rankings/en/trending.md) · [✨ Everyday AI](rankings/en/everyday-ai.md) · [🧠 Open Models](rankings/en/models.md) · [📂 Categories](#categories) · [📰 Daily Digest](rankings/en/daily/2027-01-02.md) · [🌐 Interactive Web App](https://konradhanus.github.io/top-100-ai/)
 
 Every day via GitHub Actions, this repository scans GitHub and Hugging Face, filters out pure link lists and archived spam, tracks star growth over time, classifies every project into 8 clear AI domains, and publishes bilingual **English & Polish** rankings alongside a searchable interactive web app.
 
 | Tracked AI Projects | Top 100 Combined Stars | Everyday AI Tools | Open Models (GH + HF) | Daily Snapshots | Last Updated |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **630** | **11.78M ⭐** | **40** | **65** (40 + 25) | **#4** | **`2027-01-01`** |
+| **629** | **11.80M ⭐** | **40** | **65** (40 + 25) | **#5** | **`2027-01-02`** |
 
 <a id="categories"></a>
 
@@ -25,11 +25,11 @@ Jump straight into any of the 8 core AI domains. Every category page lists all p
 | Category | Projects | Focus | Top 3 Projects |
 | --- | ---: | --- | --- |
 | [🤖 **AI Agents & Automation**](rankings/en/categories/agents-automation.md) | **30** | Autonomous agents, multi-agent orchestration, MCP servers, and AI-powered workflow automation. | [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) · [hermes-agent](https://github.com/NousResearch/hermes-agent) · [orca](https://github.com/stablyai/orca) |
-| [💬 **Chatbots, UI & Everyday Assistants**](rankings/en/categories/chat-assistants.md) | **7** | Ready-to-use chat interfaces, desktop/web AI clients, personal assistants, and interactive AI frontends. | [open-webui](https://github.com/open-webui/open-webui) · [NextChat](https://github.com/ChatGPTNextWeb/NextChat) · [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) |
-| [💻 **Coding & Developer Tools**](rankings/en/categories/coding-devtools.md) | **26** | AI coding assistants, terminal agents, IDE integrations, LLM gateways, evals, and developer SDKs. | [superpowers](https://github.com/obra/superpowers) · [ECC](https://github.com/affaan-m/ECC) · [opencode](https://github.com/anomalyco/opencode) |
+| [💬 **Chatbots, UI & Everyday Assistants**](rankings/en/categories/chat-assistants.md) | **8** | Ready-to-use chat interfaces, desktop/web AI clients, personal assistants, and interactive AI frontends. | [open-webui](https://github.com/open-webui/open-webui) · [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) · [NextChat](https://github.com/ChatGPTNextWeb/NextChat) |
+| [💻 **Coding & Developer Tools**](rankings/en/categories/coding-devtools.md) | **27** | AI coding assistants, terminal agents, IDE integrations, LLM gateways, evals, and developer SDKs. | [superpowers](https://github.com/obra/superpowers) · [ECC](https://github.com/affaan-m/ECC) · [opencode](https://github.com/anomalyco/opencode) |
 | [🧠 **Open Models & Local LLM Runners**](rankings/en/categories/models-local-llm.md) | **14** | Open-weight foundation models, high-speed inference servers, and local LLM runners for consumer hardware. | [ollama](https://github.com/ollama/ollama) · [llama.cpp](https://github.com/ggml-org/llama.cpp) · [DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3) |
 | [🎨 **Image, Video & Audio AI**](rankings/en/categories/image-video-audio.md) | **19** | Diffusion studios, image/video generation, speech-to-text, text-to-speech, voice cloning, and media editing. | [stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) · [ComfyUI](https://github.com/Comfy-Org/ComfyUI) · [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) |
-| [📚 **RAG, Knowledge & Productivity**](rankings/en/categories/rag-productivity.md) | **22** | Document Q&A, vector databases, AI memory layers, web scrapers for LLMs, and personal knowledge tools. | [firecrawl](https://github.com/firecrawl/firecrawl) · [markitdown](https://github.com/microsoft/markitdown) · [graphify](https://github.com/Graphify-Labs/graphify) |
+| [📚 **RAG, Knowledge & Productivity**](rankings/en/categories/rag-productivity.md) | **20** | Document Q&A, vector databases, AI memory layers, web scrapers for LLMs, and personal knowledge tools. | [firecrawl](https://github.com/firecrawl/firecrawl) · [markitdown](https://github.com/microsoft/markitdown) · [graphify](https://github.com/Graphify-Labs/graphify) |
 | [⚙️ **Frameworks, Fine-Tuning & MLOps**](rankings/en/categories/frameworks-mlops.md) | **9** | Deep learning frameworks, fine-tuning suites, distributed training, experiment tracking, and model… | [tensorflow](https://github.com/tensorflow/tensorflow) · [transformers](https://github.com/huggingface/transformers) · [pytorch](https://github.com/pytorch/pytorch) |
 | [🔬 **Multimodal, Vision & Robotics**](rankings/en/categories/multimodal-vision.md) | **8** | Computer vision, OCR, object detection, vision-language models, 3D simulation, and embodied robotics AI. | [RuView](https://github.com/ruvnet/RuView) · [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) · [opencv](https://github.com/opencv/opencv) |
 
@@ -37,40 +37,40 @@ Jump straight into any of the 8 core AI domains. Every category page lists all p
 
 | # | Project | Category | Stars | 24h Δ | Language | Description |
 | :---: | --- | --- | ---: | ---: | --- | --- |
-| 🥇 1 | [**obra/superpowers**](https://github.com/obra/superpowers) | [💻 Coding & Developer Tools](rankings/en/categories/coding-devtools.md) | **346.8k** | **+342** | Shell | An agentic skills framework & software development methodology that works. |
-| 🥈 2 | [**affaan-m/ECC**](https://github.com/affaan-m/ECC) [🌐](https://ecc.tools) | [💻 Coding & Developer Tools](rankings/en/categories/coding-devtools.md) | **332.9k** | **+428** | JavaScript | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first… |
-| 🥉 3 | [**deepseek-ai/deepseek-harness**](https://github.com/deepseek-ai/deepseek-harness) [🌐](https://deepseek.com/harness) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **303.6k** | **+349** | TypeScript | DeepSeek Harness: Everything is a Plugin. |
-| 4 | [**NousResearch/hermes-agent**](https://github.com/NousResearch/hermes-agent) [🌐](https://hermesagent.com) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **278.7k** | **+197** | Python | The agent that grows with you |
-| 5 | [**anomalyco/opencode**](https://github.com/anomalyco/opencode) [🌐](https://opencode.ai) | [💻 Coding & Developer Tools](rankings/en/categories/coding-devtools.md) | **238.5k** | **+323** | Rust | The open source coding agent. |
-| 6 | [**stablyai/orca**](https://github.com/stablyai/orca) [🌐](https://orca.dev) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **229.2k** | **+1,564** | TypeScript | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on… |
-| 7 | [**firecrawl/firecrawl**](https://github.com/firecrawl/firecrawl) [🌐](https://firecrawl.dev) | [📚 RAG, Knowledge & Productivity](rankings/en/categories/rag-productivity.md) | **227.9k** | **+893** | TypeScript | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to… |
-| 8 | [**DietrichGebert/ponytail**](https://github.com/DietrichGebert/ponytail) [🌐](https://ponytail.dev) | [💻 Coding & Developer Tools](rankings/en/categories/coding-devtools.md) | **223.5k** | **+514** | JavaScript | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
-| 9 | [**n8n-io/n8n**](https://github.com/n8n-io/n8n) [🌐](https://n8n.io) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **216.2k** | **+80** | TypeScript | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code… |
-| 10 | [**microsoft/markitdown**](https://github.com/microsoft/markitdown) | [📚 RAG, Knowledge & Productivity](rankings/en/categories/rag-productivity.md) | **205.9k** | **+193** | Python | Python tool for converting files and office documents to Markdown. |
-| 11 | [**tensorflow/tensorflow**](https://github.com/tensorflow/tensorflow) [🌐](https://tensorflow.org) | [⚙️ Frameworks, Fine-Tuning & MLOps](rankings/en/categories/frameworks-mlops.md) | **200.5k** | **+53** | C++ | An Open Source Machine Learning Framework for Everyone |
-| 12 | [**ollama/ollama**](https://github.com/ollama/ollama) [🌐](https://ollama.com) | [🧠 Open Models & Local LLM Runners](rankings/en/categories/models-local-llm.md) | **192.1k** | **+87** | Go | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
-| 13 | [**Significant-Gravitas/AutoGPT**](https://github.com/Significant-Gravitas/AutoGPT) [🌐](https://agpt.co) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **188.9k** | **+17** | Python | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or… |
-| 14 | [**huggingface/transformers**](https://github.com/huggingface/transformers) [🌐](https://huggingface.co/transformers) | [⚙️ Frameworks, Fine-Tuning & MLOps](rankings/en/categories/frameworks-mlops.md) | **170.6k** | **+39** | Python | 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision… |
-| 15 | [**Graphify-Labs/graphify**](https://github.com/Graphify-Labs/graphify) [🌐](https://graphify.com) | [📚 RAG, Knowledge & Productivity](rankings/en/categories/rag-productivity.md) | **167.8k** | **+417** | Python | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify… |
+| 🥇 1 | [**obra/superpowers**](https://github.com/obra/superpowers) | [💻 Coding & Developer Tools](rankings/en/categories/coding-devtools.md) | **347.2k** | **+409** | Shell | An agentic skills framework & software development methodology that works. |
+| 🥈 2 | [**affaan-m/ECC**](https://github.com/affaan-m/ECC) [🌐](https://ecc.tools) | [💻 Coding & Developer Tools](rankings/en/categories/coding-devtools.md) | **333.4k** | **+487** | JavaScript | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first… |
+| 🥉 3 | [**deepseek-ai/deepseek-harness**](https://github.com/deepseek-ai/deepseek-harness) [🌐](https://deepseek.com/harness) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **304.0k** | **+399** | TypeScript | DeepSeek Harness: Everything is a Plugin. |
+| 4 | [**NousResearch/hermes-agent**](https://github.com/NousResearch/hermes-agent) [🌐](https://hermesagent.com) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **278.9k** | **+262** | Python | The agent that grows with you |
+| 5 | [**anomalyco/opencode**](https://github.com/anomalyco/opencode) [🌐](https://opencode.ai) | [💻 Coding & Developer Tools](rankings/en/categories/coding-devtools.md) | **238.9k** | **+338** | Rust | The open source coding agent. |
+| 6 | [**stablyai/orca**](https://github.com/stablyai/orca) [🌐](https://orca.dev) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **230.9k** | **+1,644** | TypeScript | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on… |
+| 7 | [**firecrawl/firecrawl**](https://github.com/firecrawl/firecrawl) [🌐](https://firecrawl.dev) | [📚 RAG, Knowledge & Productivity](rankings/en/categories/rag-productivity.md) | **228.9k** | **+1,027** | TypeScript | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to… |
+| 8 | [**DietrichGebert/ponytail**](https://github.com/DietrichGebert/ponytail) [🌐](https://ponytail.dev) | [💻 Coding & Developer Tools](rankings/en/categories/coding-devtools.md) | **224.2k** | **+673** | JavaScript | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
+| 9 | [**n8n-io/n8n**](https://github.com/n8n-io/n8n) [🌐](https://n8n.io) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **216.3k** | **+85** | TypeScript | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code… |
+| 10 | [**microsoft/markitdown**](https://github.com/microsoft/markitdown) | [📚 RAG, Knowledge & Productivity](rankings/en/categories/rag-productivity.md) | **206.1k** | **+184** | Python | Python tool for converting files and office documents to Markdown. |
+| 11 | [**tensorflow/tensorflow**](https://github.com/tensorflow/tensorflow) [🌐](https://tensorflow.org) | [⚙️ Frameworks, Fine-Tuning & MLOps](rankings/en/categories/frameworks-mlops.md) | **200.6k** | **+35** | C++ | An Open Source Machine Learning Framework for Everyone |
+| 12 | [**ollama/ollama**](https://github.com/ollama/ollama) [🌐](https://ollama.com) | [🧠 Open Models & Local LLM Runners](rankings/en/categories/models-local-llm.md) | **192.2k** | **+95** | Go | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| 13 | [**Significant-Gravitas/AutoGPT**](https://github.com/Significant-Gravitas/AutoGPT) [🌐](https://agpt.co) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **188.9k** | **+15** | Python | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or… |
+| 14 | [**huggingface/transformers**](https://github.com/huggingface/transformers) [🌐](https://huggingface.co/transformers) | [⚙️ Frameworks, Fine-Tuning & MLOps](rankings/en/categories/frameworks-mlops.md) | **170.6k** | **+46** | Python | 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision… |
+| 15 | [**Graphify-Labs/graphify**](https://github.com/Graphify-Labs/graphify) [🌐](https://graphify.com) | [📚 RAG, Knowledge & Productivity](rankings/en/categories/rag-productivity.md) | **168.4k** | **+567** | Python | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify… |
 
 **[→ View the full Top 100 AI Projects ranking](rankings/en/top-100.md)**
 
 ## 🚀 Top 10 Fastest Growing & Rising Stars
 
-> **Growth Mode (Live Snapshots):** Tracking live daily star deltas across `4` recorded snapshots alongside long-term star velocity (`⭐/day`).
+> **Growth Mode (Live Snapshots):** Tracking live daily star deltas across `5` recorded snapshots alongside long-term star velocity (`⭐/day`).
 
 | # | Project | Category | Stars | 24h Δ | Velocity | Description |
 | :---: | --- | --- | ---: | ---: | ---: | --- |
-| 🥇 1 | [**stablyai/orca**](https://github.com/stablyai/orca) [🌐](https://orca.dev) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **229.2k** | **+1,564** | 790 ⭐/day | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available… |
-| 🥈 2 | [**ccch1mneyyy/dsh-Go**](https://github.com/ccch1mneyyy/dsh-Go) [🌐](https://go.chimneys.ai) | [💬 Chatbots, UI & Everyday Assistants](rankings/en/categories/chat-assistants.md) | **88.3k** | **+1,384** | 1298 ⭐/day | Mobile AI agent companion for running DeepSeek Harness, Claude Code, and Codex locally on your phone or… |
-| 🥉 3 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **61.4k** | **+900** | 723 ⭐/day | Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go… |
-| 4 | [**pingdotgg/t3code**](https://github.com/pingdotgg/t3code) [🌐](https://t3.codes) | [💻 Coding & Developer Tools](rankings/en/categories/coding-devtools.md) | **120.0k** | **+968** | 367 ⭐/day | The best way to control Claude Code, Codex and more from any computer or phone |
-| 5 | [**firecrawl/firecrawl**](https://github.com/firecrawl/firecrawl) [🌐](https://firecrawl.dev) | [📚 RAG, Knowledge & Productivity](rankings/en/categories/rag-productivity.md) | **227.9k** | **+893** | 230 ⭐/day | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web… |
-| 6 | [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) [🌐](https://decepticon.red) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **33.6k** | **+818** | 58.6 ⭐/day | Autonomous Hacking Agent for Red Team |
-| 7 | [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) [🌐](https://freefall.run) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **48.6k** | **+481** | 2857 ⭐/day | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works… |
-| 8 | [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) | [🔬 Multimodal, Vision & Robotics](rankings/en/categories/multimodal-vision.md) | **43.4k** | **+514** | 1448 ⭐/day | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep… |
-| 9 | [**deepseek-ai/deepseek-harness**](https://github.com/deepseek-ai/deepseek-harness) [🌐](https://deepseek.com/harness) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **303.6k** | **+349** | 2153 ⭐/day | DeepSeek Harness: Everything is a Plugin. |
-| 10 | [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) [🌐](https://hyperframes.studio) | [🎨 Image, Video & Audio AI](rankings/en/categories/image-video-audio.md) | **118.0k** | **+513** | 397 ⭐/day | Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or… |
+| 🥇 1 | [**stablyai/orca**](https://github.com/stablyai/orca) [🌐](https://orca.dev) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **230.9k** | **+1,644** | 793 ⭐/day | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available… |
+| 🥈 2 | [**ccch1mneyyy/dsh-Go**](https://github.com/ccch1mneyyy/dsh-Go) [🌐](https://go.chimneys.ai) | [💬 Chatbots, UI & Everyday Assistants](rankings/en/categories/chat-assistants.md) | **89.6k** | **+1,316** | 1298 ⭐/day | Mobile AI agent companion for running DeepSeek Harness, Claude Code, and Codex locally on your phone or… |
+| 🥉 3 | [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) [🌐](https://decepticon.red) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **34.8k** | **+1,135** | 60.5 ⭐/day | Autonomous Hacking Agent for Red Team |
+| 4 | [**pingdotgg/t3code**](https://github.com/pingdotgg/t3code) [🌐](https://t3.codes) | [💻 Coding & Developer Tools](rankings/en/categories/coding-devtools.md) | **121.0k** | **+991** | 369 ⭐/day | The best way to control Claude Code, Codex and more from any computer or phone |
+| 5 | [**firecrawl/firecrawl**](https://github.com/firecrawl/firecrawl) [🌐](https://firecrawl.dev) | [📚 RAG, Knowledge & Productivity](rankings/en/categories/rag-productivity.md) | **228.9k** | **+1,027** | 231 ⭐/day | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web… |
+| 6 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **62.3k** | **+848** | 724 ⭐/day | Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go… |
+| 7 | [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) | [🔬 Multimodal, Vision & Robotics](rankings/en/categories/multimodal-vision.md) | **44.1k** | **+624** | 1421 ⭐/day | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep… |
+| 8 | [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) [🌐](https://freefall.run) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **49.1k** | **+486** | 2725 ⭐/day | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works… |
+| 9 | [**DietrichGebert/ponytail**](https://github.com/DietrichGebert/ponytail) [🌐](https://ponytail.dev) | [💻 Coding & Developer Tools](rankings/en/categories/coding-devtools.md) | **224.2k** | **+673** | 1099 ⭐/day | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
+| 10 | [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) [🌐](https://hyperframes.studio) | [🎨 Image, Video & Audio AI](rankings/en/categories/image-video-audio.md) | **118.6k** | **+629** | 398 ⭐/day | Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or… |
 
 **[→ View all 50 Fastest Growing AI Projects & New Surging repos](rankings/en/trending.md)**
 
@@ -80,13 +80,13 @@ Practical, ready-to-use AI apps, chat UIs, local LLM runners, voice/image studio
 
 | # | Tool | Links | Category | Stars | How It Helps |
 | :---: | --- | --- | --- | ---: | --- |
-| 1 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | [GitHub](https://github.com/NousResearch/hermes-agent) · [🌐 Website](https://hermesagent.com) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **278.7k** | The agent that grows with you |
-| 2 | [**opencode**](https://github.com/anomalyco/opencode) | [GitHub](https://github.com/anomalyco/opencode) · [🌐 Website](https://opencode.ai) | [💻 Coding & Developer Tools](rankings/en/categories/coding-devtools.md) | **238.5k** | The open source coding agent. |
-| 3 | [**n8n**](https://github.com/n8n-io/n8n) | [GitHub](https://github.com/n8n-io/n8n) · [🌐 Website](https://n8n.io) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **216.2k** | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code… |
-| 4 | [**markitdown**](https://github.com/microsoft/markitdown) | [GitHub](https://github.com/microsoft/markitdown) | [📚 RAG, Knowledge & Productivity](rankings/en/categories/rag-productivity.md) | **205.9k** | Python tool for converting files and office documents to Markdown. |
-| 5 | [**ollama**](https://github.com/ollama/ollama) | [GitHub](https://github.com/ollama/ollama) · [🌐 Website](https://ollama.com) | [🧠 Open Models & Local LLM Runners](rankings/en/categories/models-local-llm.md) | **192.1k** | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| 1 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | [GitHub](https://github.com/NousResearch/hermes-agent) · [🌐 Website](https://hermesagent.com) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **278.9k** | The agent that grows with you |
+| 2 | [**opencode**](https://github.com/anomalyco/opencode) | [GitHub](https://github.com/anomalyco/opencode) · [🌐 Website](https://opencode.ai) | [💻 Coding & Developer Tools](rankings/en/categories/coding-devtools.md) | **238.9k** | The open source coding agent. |
+| 3 | [**n8n**](https://github.com/n8n-io/n8n) | [GitHub](https://github.com/n8n-io/n8n) · [🌐 Website](https://n8n.io) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **216.3k** | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code… |
+| 4 | [**markitdown**](https://github.com/microsoft/markitdown) | [GitHub](https://github.com/microsoft/markitdown) | [📚 RAG, Knowledge & Productivity](rankings/en/categories/rag-productivity.md) | **206.1k** | Python tool for converting files and office documents to Markdown. |
+| 5 | [**ollama**](https://github.com/ollama/ollama) | [GitHub](https://github.com/ollama/ollama) · [🌐 Website](https://ollama.com) | [🧠 Open Models & Local LLM Runners](rankings/en/categories/models-local-llm.md) | **192.2k** | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
 | 6 | [**AutoGPT**](https://github.com/Significant-Gravitas/AutoGPT) | [GitHub](https://github.com/Significant-Gravitas/AutoGPT) · [🌐 Website](https://agpt.co) | [🤖 AI Agents & Automation](rankings/en/categories/agents-automation.md) | **188.9k** | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or… |
-| 7 | [**cc-switch**](https://github.com/farion1231/cc-switch) | [GitHub](https://github.com/farion1231/cc-switch) · [🌐 Website](https://ccswitch.io) | [💻 Coding & Developer Tools](rankings/en/categories/coding-devtools.md) | **165.6k** | A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only… |
+| 7 | [**cc-switch**](https://github.com/farion1231/cc-switch) | [GitHub](https://github.com/farion1231/cc-switch) · [🌐 Website](https://ccswitch.io) | [💻 Coding & Developer Tools](rankings/en/categories/coding-devtools.md) | **165.8k** | A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only… |
 | 8 | [**stable-diffusion-webui**](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | [GitHub](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | [🎨 Image, Video & Audio AI](rankings/en/categories/image-video-audio.md) | **165.5k** | Stable Diffusion web UI |
 
 **[→ Browse all 40 tools in Everyday AI Picks](rankings/en/everyday-ai.md)**
@@ -97,21 +97,21 @@ Practical, ready-to-use AI apps, chat UIs, local LLM runners, voice/image studio
 
 | # | Project | Stars | 24h Δ | Description |
 | :---: | --- | ---: | ---: | --- |
-| 1 | [**ollama/ollama**](https://github.com/ollama/ollama) [🌐](https://ollama.com) | **192.1k** | **+87** | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
-| 2 | [**huggingface/transformers**](https://github.com/huggingface/transformers) [🌐](https://huggingface.co/transformers) | **170.6k** | **+39** | 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision… |
-| 3 | [**AUTOMATIC1111/stable-diffusion-webui**](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | **165.5k** | **-2** | Stable Diffusion web UI |
-| 4 | [**open-webui/open-webui**](https://github.com/open-webui/open-webui) [🌐](https://openwebui.com) | **162.6k** | **+56** | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
-| 5 | [**Comfy-Org/ComfyUI**](https://github.com/Comfy-Org/ComfyUI) [🌐](https://www.comfy.org/) | **154.2k** | **+119** | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest… |
+| 1 | [**ollama/ollama**](https://github.com/ollama/ollama) [🌐](https://ollama.com) | **192.2k** | **+95** | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| 2 | [**huggingface/transformers**](https://github.com/huggingface/transformers) [🌐](https://huggingface.co/transformers) | **170.6k** | **+46** | 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision… |
+| 3 | [**AUTOMATIC1111/stable-diffusion-webui**](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | **165.5k** | **+4** | Stable Diffusion web UI |
+| 4 | [**open-webui/open-webui**](https://github.com/open-webui/open-webui) [🌐](https://openwebui.com) | **162.7k** | **+82** | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
+| 5 | [**Comfy-Org/ComfyUI**](https://github.com/Comfy-Org/ComfyUI) [🌐](https://www.comfy.org/) | **154.4k** | **+184** | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest… |
 
 ### Trending Open Models on Hugging Face
 
 | # | Model | Task | Likes | Downloads |
 | :---: | --- | --- | ---: | ---: |
-| 1 | [**TelegramMessenger/TinyASR**](https://huggingface.co/TelegramMessenger/TinyASR) | `automatic-speech-recognition` | ❤️ 4.0k | ⬇️ 284.4k |
-| 2 | [**openbmb/MiniCPM-o-5_5**](https://huggingface.co/openbmb/MiniCPM-o-5_5) | `any-to-any` | ❤️ 1.0k | ⬇️ 6.2k |
-| 3 | [**Qwen/Qwen4-35B-A3B**](https://huggingface.co/Qwen/Qwen4-35B-A3B) | `image-text-to-text` | ❤️ 12.8k | ⬇️ 657.9k |
-| 4 | [**sand-ai/MAGI-2**](https://huggingface.co/sand-ai/MAGI-2) | `text-to-video` | ❤️ 710 | ⬇️ 3.2k |
-| 5 | [**FermionResearch/Neutrino-2**](https://huggingface.co/FermionResearch/Neutrino-2) | `text-generation` | ❤️ 1.3k | ⬇️ 22.7k |
+| 1 | [**TelegramMessenger/TinyASR**](https://huggingface.co/TelegramMessenger/TinyASR) | `automatic-speech-recognition` | ❤️ 4.4k | ⬇️ 284.4k |
+| 2 | [**openbmb/MiniCPM-o-5_5**](https://huggingface.co/openbmb/MiniCPM-o-5_5) | `any-to-any` | ❤️ 1.1k | ⬇️ 6.2k |
+| 3 | [**Qwen/Qwen4-35B-A3B**](https://huggingface.co/Qwen/Qwen4-35B-A3B) | `image-text-to-text` | ❤️ 12.9k | ⬇️ 657.9k |
+| 4 | [**sand-ai/MAGI-2**](https://huggingface.co/sand-ai/MAGI-2) | `text-to-video` | ❤️ 781 | ⬇️ 3.2k |
+| 5 | [**neuphonic/neutts-mini-1**](https://huggingface.co/neuphonic/neutts-mini-1) | `text-to-speech` | ❤️ 1.1k | ⬇️ 24.6k |
 
 **[→ Explore full Open Models & Hugging Face leaderboard](rankings/en/models.md)**
 
@@ -119,7 +119,7 @@ Practical, ready-to-use AI apps, chat UIs, local LLM runners, voice/image studio
 
 Every daily run records a timestamped snapshot so you can track new Top 100 entrants, daily star gainers, and category trends over time.
 
-- **[Today's Daily Digest (2027-01-01)](rankings/en/daily/2027-01-01.md)**
+- **[Today's Daily Digest (2027-01-02)](rankings/en/daily/2027-01-02.md)**
 - **[Browse Full Daily Archive](rankings/en/archive.md)**
 
 ## ⚙️ How It Works & Methodology
@@ -140,4 +140,4 @@ Every daily run records a timestamped snapshot so you can track new Top 100 entr
 
 [↑ Back to Top](#top) · [🏠 Home](README.md) · [🇵🇱 Polski](README.pl.md) · [🌐 Interactive Web App](https://konradhanus.github.io/top-100-ai/)
 
-_Auto-generated on `2027-01-01T14:00:00Z` by `top-100-ai`_
+_Auto-generated on `2027-01-02T12:41:25Z` by `top-100-ai`_
